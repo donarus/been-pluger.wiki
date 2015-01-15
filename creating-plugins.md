@@ -1,6 +1,6 @@
 TODO..
 
-Plugin is a zip file with '**\*.plugin**' extension with the following structure:
+Plugin is a simple zip file with '**\*.plugin**' extension with the following structure:
 ```
 sample-plugin.plugin                                               (1)
 |    sample-plugin-1.2.3.jar                                       (2)
@@ -61,4 +61,4 @@ sample-plugin.plugin                                               (1)
   /**/ 
 }
 ```
-Although plugin can be created by hand, the simplest way to create new Pluginator plugin is using provided [[Maven plugin|maven-plugin]].
+Although plugin can be created by hand, there is much easier way using provided [[Maven plugin|maven-plugin]].
