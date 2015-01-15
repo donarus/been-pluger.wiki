@@ -17,7 +17,7 @@ sample-plugin.plugin                                               (1)
                          └─── 1.2.3
                               |    sampledependency-2-1.2.3.jar
 ```
-**(1)** plugin file itself ... **(2)** plugin artifact named as *artifactId*-*version*-*.jar* ... **(3)** plugin descriptor file with structure described below in this document ... **(4)** all dependencies are placed in *lib* directory ... **(5)** one of the dependencies
+**(1)** plugin file itself ... **(2)** plugin artifact named as *artifactId*-*version*.*jar* ... **(3)** plugin descriptor file with structure described below in this document ... **(4)** all dependencies are placed in *lib* directory ... **(5)** one of the dependencies
 
 
 
