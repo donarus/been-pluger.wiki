@@ -61,3 +61,4 @@ sample-plugin.plugin                                               (1)
   /**/ 
 }
 ```
+Although plugin can be created by hand, the simplest way to create new Pluginator plugin is using provided [[Maven plugin|maven-plugin]].
