@@ -2,22 +2,23 @@ TODO..
 
 Plugin is a zip file with '**\*.plugin**' extension with the following structure:
 ```
-sample-plugin.plugin
-|    sample-plugin-1.2.3.jar
-|    plugin-descriptor.json
-└─── lib
+sample-plugin.plugin                                               (1)
+|    sample-plugin-1.2.3.jar                                       (2)
+|    plugin-descriptor.json                                        (3)
+└─── lib                                                           (4)
      └─── com
           └─── example
                └─── sampledependency
                     ├─── sampledependency-1
                     |    └─── 1.2.3
-                    |         |    sampledependency-1-1.2.3.jar
+                    |         |    sampledependency-1-1.2.3.jar    (5)
                     |
                     └─── sampledependency-2
                          └─── 1.2.3
                               |    sampledependency-2-1.2.3.jar
 ```
-**NOTE:** *plugin dependencies are not supported yet*
+**(1)** plugin file itself ... **(2)** plugin artifact named as *artifactId*-*version*-*.jar* ... **(3)** plugin descriptor file with structure described below in this document ... **(4)** all dependencies are placed in *lib* directory ... **(5)** one of the dependencies
+
 
 
 ```json
