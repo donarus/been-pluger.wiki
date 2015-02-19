@@ -34,13 +34,13 @@ sample-plugin.plugin                                               (1)
       "groupId" : "com.example.sampledependency",
       "artifactId" : "sampledependency-1",
       "version" : "1.2.3",
-      "scope" : "required"
+      "scope" : "REQUIRED"
     },
     {
       "groupId" : "com.example.sampledependency",
       "artifactId" : "sampledependency-2",
       "version" : "1.2.3",
-      "scope" : "optional"
+      "scope" : "OPTIONAL"
     }
   ],
   /* Plugin dependencies are not supported yet !!! */
@@ -49,13 +49,13 @@ sample-plugin.plugin                                               (1)
   /**/       "groupId" : "com.example.sampleplugin",
   /**/       "artifactId" : "sample-plugin-2",
   /**/       "version" : "1.2.3",
-  /**/       "scope" : "required"
+  /**/       "scope" : "REQUIRED"
   /**/     },
   /**/     {
   /**/       "groupId" : "com.example.sampleplugin",
   /**/       "artifactId" : "sample-plugin-3",
   /**/       "version" : "1.2.3",
-  /**/       "scope" : "optional"
+  /**/       "scope" : "OPTIONAL"
   /**/     }
   /**/   ]
   /**/ 
