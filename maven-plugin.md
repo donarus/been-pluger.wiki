@@ -26,3 +26,7 @@ Jast add the following lines to **build/plugins** section of your maven pom.xml 
 ```
 
 Don't forget to configure correct **activator** of the plugin/module.
+
+THen when you invoke `mvn:package` on your project pluger-maven-plugin will generate the pluger plugin package (*.plugin) from your sources into **target** folder of your project.
+
+Everything the plugin does is it collects all transitive compile and runtime dependencies (optional dependencies included), generates approprate plugin json desctiptor and creates final plugin package (*.plugin) for you.
